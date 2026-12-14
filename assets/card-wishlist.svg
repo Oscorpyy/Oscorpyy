@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="136" viewBox="0 0 1200 136" role="img" aria-label="wishlist: Serverless gift wishlist app with automatic OpenGraph metadata scraping and anti-spoiler dual links for creators and guests.">
+<defs>
+  <clipPath id="cc_02"><rect width="1200" height="136" rx="12"/></clipPath>
+  <radialGradient id="cg_02" cx="1" cy="0" r="0.85">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".07"/>
+    <stop offset=".6" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<g clip-path="url(#cc_02)">
+  <rect width="1200" height="136" fill="#111116"/>
+  <rect width="1200" height="136" fill="url(#cg_02)">
+    <animate attributeName="opacity" values=".65;1;.65" dur="6s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<rect x=".5" y=".5" width="1199" height="135" rx="12" fill="none" stroke="#23232b"/>
+<path d="M0.5 21V12A11.5 11.5 0 0 1 12 0.5H21" fill="none" stroke="#ef233c" stroke-width="1.6" stroke-linecap="round"/><path d="M1179 0.5H1188A11.5 11.5 0 0 1 1199.5 12V21" fill="none" stroke="#32323d" stroke-width="1.2" stroke-linecap="round"/><path d="M0.5 115V124A11.5 11.5 0 0 0 12 135.5H21" fill="none" stroke="#32323d" stroke-width="1.2" stroke-linecap="round"/><path d="M1179 135.5H1188A11.5 11.5 0 0 0 1199.5 124V115" fill="none" stroke="#32323d" stroke-width="1.2" stroke-linecap="round"/>
+
+<!-- Index column -->
+<text x="56" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" font-weight="700" fill="#a1a1aa">02</text>
+<line x1="94" y1="24" x2="94" y2="112" stroke="#23232b" stroke-width="1"/>
+
+<!-- Title + Tag -->
+<text x="122" y="52" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-.5" fill="#fafafa">wishlist</text>
+<rect x="232.64" y="33" width="77.6" height="22" rx="4" fill="#fafafa" fill-opacity=".08" stroke="#fafafa" stroke-opacity=".4"/>
+<text x="271.44" y="48" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing=".8" fill="#fafafa">PERSONAL</text>
+
+<!-- Description -->
+<text x="122" y="82" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#a1a1aa">Serverless gift wishlist app with automatic OpenGraph metadata scraping and</text><text x="122" y="103" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#a1a1aa">anti-spoiler dual links for creators and guests.</text>
+
+<!-- Stack pills & arrow -->
+<rect x="1056.8" y="54" width="79.2" height="26" rx="5" fill="#09090b" stroke="#23232b"/><text x="1096.4" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#a1a1aa">Tailwind</text><rect x="969.6" y="54" width="79.2" height="26" rx="5" fill="#09090b" stroke="#23232b"/><text x="1009.2" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#a1a1aa">Supabase</text><rect x="867.6" y="54" width="94" height="26" rx="5" fill="#09090b" stroke="#23232b"/><text x="914.6" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#a1a1aa">TypeScript</text><rect x="787.8" y="54" width="71.8" height="26" rx="5" fill="#09090b" stroke="#23232b"/><text x="823.7" y="71" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#a1a1aa">Next.js</text>
+<text x="1170" y="74" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#fafafa">↗</text>
+</svg>

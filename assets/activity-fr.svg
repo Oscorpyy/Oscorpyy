@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="ACTIVITÉ GITHUB">
+<g>
+  <rect x=".5" y=".5" width="591" height="199" rx="12" fill="#09090b" stroke="#23232b"/>
+  <path d="M0.5 21V12A11.5 11.5 0 0 1 12 0.5H21" fill="none" stroke="#ef233c" stroke-width="1.6" stroke-linecap="round"/><path d="M571 0.5H580A11.5 11.5 0 0 1 591.5 12V21" fill="none" stroke="#32323d" stroke-width="1.2" stroke-linecap="round"/><path d="M0.5 179V188A11.5 11.5 0 0 0 12 199.5H21" fill="none" stroke="#32323d" stroke-width="1.2" stroke-linecap="round"/><path d="M571 199.5H580A11.5 11.5 0 0 0 591.5 188V179" fill="none" stroke="#32323d" stroke-width="1.2" stroke-linecap="round"/>
+  <rect x="28" y="24" width="6" height="6" fill="#ef233c"/>
+  <text x="44" y="31" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="1.4" fill="#a1a1aa">04 // LANGAGES LES PLUS UTILISÉS</text>
+  <rect x="28" y="64" width="536" height="8" rx="4" fill="#111116"/>
+  <rect x="28" y="64" width="241.2" height="8" rx="4" fill="#ef233c"/>
+  <text x="28" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#63636e">Synchronisé automatiquement par GitHub Actions</text>
+</g>
+<g transform="translate(608 0)">
+  <rect x=".5" y=".5" width="591" height="199" rx="12" fill="#09090b" stroke="#23232b"/>
+  <path d="M0.5 21V12A11.5 11.5 0 0 1 12 0.5H21" fill="none" stroke="#ef233c" stroke-width="1.6" stroke-linecap="round"/><path d="M571 0.5H580A11.5 11.5 0 0 1 591.5 12V21" fill="none" stroke="#32323d" stroke-width="1.2" stroke-linecap="round"/><path d="M0.5 179V188A11.5 11.5 0 0 0 12 199.5H21" fill="none" stroke="#32323d" stroke-width="1.2" stroke-linecap="round"/><path d="M571 199.5H580A11.5 11.5 0 0 0 591.5 188V179" fill="none" stroke="#32323d" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="28" y="31" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="1.4" fill="#a1a1aa">ACTIVITÉ GITHUB</text>
+  <text x="98.66666666666667" y="106" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#fafafa">—</text>
+  <text x="98.66666666666667" y="138" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#a1a1aa">Contributions</text>
+  <text x="296" y="106" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#ef233c">—</text>
+  <text x="296" y="138" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#ef233c">Série actuelle</text>
+  <text x="493.3333333333333" y="106" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#fafafa">—</text>
+  <text x="493.3333333333333" y="138" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#a1a1aa">Record</text>
+</g>
+</svg>
